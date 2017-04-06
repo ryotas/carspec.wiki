@@ -1,9 +1,11 @@
 
 ## Problems and Solutions
 
+Problems
 * Components may have multilevel hierarchical relationships (hasPart) as well as horizontal relationships.
 * Components may have many attributes which are not shared in difference models.
 
+Solutions
 * Graph can define relationships flexibly
 * Graph can define properties flexibly (= many or sparse columns in tables)
 
