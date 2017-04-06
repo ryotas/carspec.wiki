@@ -10,6 +10,8 @@
 
 Vertex table (opv) and edge table (ope) can be generated with UNPIVOT SQL function. 
 
+* create_opx.sql
+
 Usage of UNPIVOT function:
 
 ```
@@ -25,7 +27,7 @@ UNPIVOT EXCLUDE NULLS (
 
 ### Export graph data into files (opv/ope format)
 
-
+* export_csv.sql
 
 ### Load data from files to property graph
 
