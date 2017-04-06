@@ -27,7 +27,15 @@ UNPIVOT EXCLUDE NULLS (
 
 
 
-### Load data from files to property graph - Groovy Shell
+### Load data from files to property graph
+
+The test script opens Groovy Shell to interactively use Java API.
+
+* load_to_pg.groovy
+
+    ..
+    opgdl.loadData(opg, vfile, efile, 4/*dop*/);
+    ..
 
 <img src="https://cloud.githubusercontent.com/assets/4862919/24733566/7fbc5710-1ab3-11e7-8f34-7d3b809cdd2e.jpg" width="500px">
 
